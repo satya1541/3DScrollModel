@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "TOONHUB"
+version = "1.0.0"
+id = "artifacts/toonhub"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 20286
+
+[services.development]
+run = "pnpm --filter @workspace/toonhub run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/toonhub", "run", "build" ]
+publicDir = "artifacts/toonhub/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "20286"
+BASE_PATH = "/"

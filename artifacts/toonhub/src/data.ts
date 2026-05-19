@@ -1,0 +1,58 @@
+export const CHARACTERS = [
+  {
+    src: "https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/1.02464a56.png",
+    bg: "#F4845F",
+    name: "STAY FOCUSED",
+    style: "Street Hustle",
+    tag: "No Limits Edition",
+  },
+  {
+    src: "https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/2.b977faab.png",
+    bg: "#6BBF7A",
+    name: "WILD CHILD",
+    style: "Jungle Drip",
+    tag: "Forest Pack",
+  },
+  {
+    src: "https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/3.4df853b4.png",
+    bg: "#E882B4",
+    name: "PRETTY IN PINK",
+    style: "Glam Street",
+    tag: "Neon Blush Edition",
+  },
+  {
+    src: "https://fifth-gentle-45902158.figma.site/_components/v2/4de492f6d9cf8244ad5293233e5c6f52407d42fc/4.4457fbce.png",
+    bg: "#6EB5FF",
+    name: "BLUE SKIES",
+    style: "Sky High",
+    tag: "Cloud Series",
+  },
+  {
+    src: "/character5.png",
+    bg: "#7B2D42",
+    name: "DARK MATTER",
+    style: "Shadow Wear",
+    tag: "Stealth Drop",
+  },
+  {
+    src: "/character6.png",
+    bg: "#C0392B",
+    name: "RED ALERT",
+    style: "Danger Zone",
+    tag: "Fire Season",
+  },
+  {
+    src: "/character7.png",
+    bg: "#4A6741",
+    name: "EARTH TONE",
+    style: "Nature Core",
+    tag: "Terrain Pack",
+  },
+  {
+    src: "/character8.png",
+    bg: "#6A3FA0",
+    name: "DREAM BIG",
+    style: "No Limits",
+    tag: "Vision Series",
+  },
+];
